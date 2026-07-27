@@ -56,3 +56,5 @@ MMT/AI活用/EV/税制/外国人労働者/金融政策/コメ不足
 2024年7月27日 UPMARKET PIZZA&CAFE
 
 2025年7月27日 bistro&grill me at park
+
+2026年7月18日 SCHMATZ BBQ PROST!!
