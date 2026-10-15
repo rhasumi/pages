@@ -7,6 +7,16 @@ nav_order: 5
 
 # ミニブログ
 
+## 2026年10月15日 日経新聞やさしい経済学
+
+連載中の[やさしい経済学 進化するマクロモデル](https://www.nikkei.com/article/DGXZQOCD050M80V00C26A8000000/)は今日からニューケインジアンです。
+
+明日は今年のノーベル経済学賞のウッドフォード氏の最適金融政策です。
+
+（大学の人は日経テレコン21で見てください。）
+
+[拙著](https://www.nippyo.co.jp/shop/book/8267.html)では7章で数式を使った解説をしています。
+
 ## 2025年12月13日 [JuliaLang Japan 2025](https://julialangja.github.io/julialangja2025/)
 
 Zoomで視聴させていただき、思いの外勉強になりました。
